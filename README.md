@@ -5,5 +5,5 @@
 
 
 ♛ - Hiii my name is Grieve or my USUAL username delvge (deluge with a v) and I looove dark fantasy.                          
-✦ I am going on 22 & any pronouns are okay.                                        
-✦ Read my carrd to know my interests AND ASK ME CUZ THERE'S A LOT MORE; fromsoftware and lotr and good omens fans and twst and capilone fans especially pls find me where are you guys...  
+✦ I am 22 & any pronouns are okay.                                        
+✦ Read my carrd to know my interests AND ASK ME CUZ THERE'S A LOT MORE; fromsoftware and lotr and good omens fans and twst fans especially pls find me where are you guys...  
